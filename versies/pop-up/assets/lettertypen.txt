@@ -1,0 +1,7 @@
+Knipletter (knipletter.woff2) is een ingekorte versie van Sirin Stencil.
+Copyright (c) 2011, Cyreal (www.cyreal.org) with Reserved Font Name "Sirin" and "Sirin Stencil".
+
+Alegreya Sans (alegreya-400.woff2, alegreya-700.woff2), ingekort.
+Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)
+
+Beide vallen onder de SIL Open Font License, versie 1.1: https://openfontlicense.org
